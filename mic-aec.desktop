@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Echo-Cancelled Mic
+Name[ko]=에코 제거 마이크
+Comment=Remove speaker sound picked up by the microphone
+Comment[ko]=마이크로 들어간 스피커 소리를 제거합니다
+Exec=mic-aec-gui
+Icon=audio-input-microphone
+Categories=AudioVideo;Audio;

@@ -1,0 +1,9 @@
+/build/
+/mic-aec
+/mic-aec-gui
+/compile_flags.txt
+/dist/
+/windows/build/
+/windows/mic-aec.exe
+/windows/deps/*
+!/windows/deps/mingw.ini
